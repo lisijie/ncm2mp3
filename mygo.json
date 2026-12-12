@@ -1,0 +1,12 @@
+{
+  "name": "NCM 转 MP3",
+  "slug": "ncm-to-mp3",
+  "identifier": "com.ncm2mp3.desktop",
+  "version": "1.0.0",
+  "out": "build",
+  "copyright": "© 2026 ncm2mp3",
+  "fileAssociations": [
+    { "ext": ["ncm"], "name": "网易云音乐 NCM 音频", "mimeType": "application/x-netease-ncm" }
+  ],
+  "macos": { "minimumSystemVersion": "13.0" }
+}
